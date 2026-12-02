@@ -1,73 +1,73 @@
 {
   "meta": {
-    "generated": "2026-11-02T01:22:37+00:00",
-    "count": 35896,
-    "count_real": 32251,
-    "count_derived": 3645,
+    "generated": "2026-12-02T20:39:39+00:00",
+    "count": 36028,
+    "count_real": 32552,
+    "count_derived": 3476,
     "source": "OpenStreetMap contributors (ODbL) / Overpass API",
-    "excluded_private": 158,
+    "excluded_private": 159,
     "missing_coordinates": 0,
-    "facility_duplicates_skipped": 1666,
-    "facility_not_public_skipped": 468,
+    "facility_duplicates_skipped": 1680,
+    "facility_not_public_skipped": 456,
     "known": {
-      "multi": 8727,
-      "style": 1026,
-      "male": 2375,
-      "female": 2398,
-      "unisex": 2223,
-      "baby": 1923,
+      "multi": 8803,
+      "style": 1048,
+      "male": 2419,
+      "female": 2444,
+      "unisex": 2261,
+      "baby": 1972,
       "ostomate": 78,
-      "fee": 5540,
-      "access": 5911,
-      "h24": 2345
+      "fee": 5632,
+      "access": 6078,
+      "h24": 2422
     },
     "place": {
-      "with_place": 24091,
-      "inside": 17274,
-      "near": 6817,
+      "with_place": 25702,
+      "inside": 18592,
+      "near": 7110,
       "kinds": {
         "1": {
           "name": "駅・駅ビル",
-          "count": 3016
+          "count": 3160
         },
         "2": {
           "name": "商業施設",
-          "count": 2283
+          "count": 2257
         },
         "3": {
           "name": "公園",
-          "count": 14261
+          "count": 15702
         },
         "4": {
           "name": "道の駅・SA/PA",
-          "count": 1429
+          "count": 1533
         },
         "5": {
           "name": "公共施設",
-          "count": 1160
+          "count": 1239
         }
       }
     },
     "prefectures": {
-      "1": {
-        "name": "北海道",
-        "count": 1971
+      "2": {
+        "name": "青森県",
+        "count": 436
       },
       "3": {
         "name": "岩手県",
-        "count": 347
+        "count": 284
       },
       "4": {
         "name": "宮城県",
-        "count": 721
+        "count": 719
       },
       "5": {
         "name": "秋田県",
-        "count": 616
+        "count": 424
       },
       "6": {
         "name": "山形県",
-        "count": 287
+        "count": 286
       },
       "7": {
         "name": "福島県",
@@ -75,35 +75,35 @@
       },
       "8": {
         "name": "茨城県",
-        "count": 443
+        "count": 425
       },
       "9": {
         "name": "栃木県",
-        "count": 518
+        "count": 470
       },
       "10": {
         "name": "群馬県",
-        "count": 634
+        "count": 423
       },
       "11": {
         "name": "埼玉県",
-        "count": 1505
+        "count": 1748
       },
       "12": {
         "name": "千葉県",
-        "count": 1212
+        "count": 1170
       },
       "13": {
         "name": "東京都",
-        "count": 5133
+        "count": 5211
       },
       "14": {
         "name": "神奈川県",
-        "count": 2179
+        "count": 2460
       },
       "15": {
         "name": "新潟県",
-        "count": 483
+        "count": 482
       },
       "16": {
         "name": "富山県",
@@ -111,31 +111,27 @@
       },
       "17": {
         "name": "石川県",
-        "count": 248
+        "count": 264
       },
       "18": {
         "name": "福井県",
-        "count": 253
+        "count": 257
       },
       "19": {
         "name": "山梨県",
-        "count": 441
+        "count": 783
       },
       "20": {
         "name": "長野県",
-        "count": 1203
+        "count": 1215
       },
       "21": {
         "name": "岐阜県",
-        "count": 459
-      },
-      "22": {
-        "name": "静岡県",
-        "count": 1395
+        "count": 477
       },
       "23": {
         "name": "愛知県",
-        "count": 1807
+        "count": 2341
       },
       "24": {
         "name": "三重県",
@@ -143,27 +139,27 @@
       },
       "25": {
         "name": "滋賀県",
-        "count": 533
+        "count": 536
       },
       "26": {
         "name": "京都府",
-        "count": 1094
+        "count": 1113
       },
       "27": {
         "name": "大阪府",
-        "count": 1736
+        "count": 1750
       },
       "28": {
         "name": "兵庫県",
-        "count": 1496
+        "count": 1504
       },
       "29": {
         "name": "奈良県",
-        "count": 472
+        "count": 475
       },
       "30": {
         "name": "和歌山県",
-        "count": 382
+        "count": 386
       },
       "31": {
         "name": "鳥取県",
@@ -171,112 +167,112 @@
       },
       "32": {
         "name": "島根県",
-        "count": 265
+        "count": 267
       },
       "33": {
         "name": "岡山県",
-        "count": 591
+        "count": 395
       },
       "34": {
         "name": "広島県",
-        "count": 514
+        "count": 510
       },
       "35": {
         "name": "山口県",
-        "count": 356
+        "count": 241
       },
       "36": {
         "name": "徳島県",
-        "count": 207
+        "count": 148
       },
       "37": {
         "name": "香川県",
-        "count": 334
+        "count": 598
       },
       "38": {
         "name": "愛媛県",
-        "count": 389
+        "count": 391
       },
       "39": {
         "name": "高知県",
         "count": 403
       },
+      "40": {
+        "name": "福岡県",
+        "count": 212
+      },
       "41": {
         "name": "佐賀県",
-        "count": 847
+        "count": 825
       },
       "42": {
         "name": "長崎県",
-        "count": 413
+        "count": 418
       },
       "43": {
         "name": "熊本県",
-        "count": 353
+        "count": 336
       },
       "44": {
         "name": "大分県",
-        "count": 492
+        "count": 461
       },
       "45": {
         "name": "宮崎県",
-        "count": 350
+        "count": 357
       },
       "46": {
         "name": "鹿児島県",
-        "count": 636
-      },
-      "47": {
-        "name": "沖縄県",
-        "count": 680
+        "count": 659
       }
     }
   },
   "stats": {
-    "total": 35896,
-    "real": 32251,
-    "multi=0": 27169,
-    "style=0": 34870,
-    "male=0": 33521,
-    "female=0": 33498,
-    "unisex=0": 33673,
-    "baby=0": 33973,
-    "ostomate=0": 35818,
-    "fee=0": 30356,
-    "access=0": 29985,
-    "h24=0": 33551,
-    "with_place": 24091,
-    "place_near": 6817,
-    "placekind3": 14261,
-    "multi=1": 5788,
-    "fee=2": 5459,
-    "access=1": 4550,
-    "place_inside": 17274,
-    "placekind1": 3016,
-    "placekind2": 2283,
-    "multi=2": 353,
-    "named": 1435,
-    "placekind4": 1429,
-    "male=1": 2300,
-    "female=1": 2326,
-    "unisex=1": 2140,
-    "multi=3": 2586,
-    "baby=1": 1114,
-    "h24=1": 868,
-    "male=2": 75,
-    "unisex=2": 83,
-    "style=2": 190,
+    "total": 36028,
+    "real": 32552,
+    "multi=0": 27225,
+    "style=0": 34980,
+    "male=0": 33609,
+    "female=0": 33584,
+    "unisex=0": 33767,
+    "baby=0": 34056,
+    "ostomate=0": 35950,
+    "fee=0": 30396,
+    "access=0": 29950,
+    "h24=0": 33606,
+    "with_place": 25702,
+    "place_near": 7110,
+    "placekind3": 15702,
+    "multi=1": 5840,
+    "fee=2": 5549,
+    "access=1": 4679,
+    "place_inside": 18592,
+    "placekind1": 3160,
+    "placekind2": 2257,
+    "multi=2": 360,
+    "named": 1451,
+    "placekind4": 1533,
+    "male=1": 2341,
+    "female=1": 2368,
+    "unisex=1": 2171,
+    "multi=3": 2603,
+    "baby=1": 1140,
+    "h24=1": 878,
+    "male=2": 78,
+    "unisex=2": 90,
+    "style=2": 191,
     "style=3": 79,
-    "access=2": 1355,
-    "fee=1": 81,
-    "placekind5": 1160,
-    "h24=2": 1477,
+    "access=2": 1393,
+    "fee=1": 83,
+    "placekind5": 1239,
+    "h24=2": 1544,
     "ostomate=2": 59,
-    "style=1": 757,
-    "baby=2": 809,
+    "style=1": 778,
+    "baby=2": 832,
     "ostomate=1": 19,
-    "female=2": 72,
+    "female=2": 76,
     "access=3": 6,
-    "derived": 3645,
-    "placekind0": 1942
+    "derived": 3476,
+    "placekind0": 1811
   }
 }
